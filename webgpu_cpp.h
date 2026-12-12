@@ -50,8 +50,6 @@
 
 
 
-struct WGPUExternalTextureBindingLayout {};
-struct WGPUInstanceLimits {};
 struct WGPUMemoryHeapInfo {};
 struct WGPUOrigin2D {};
 struct WGPUPipelineLayoutStorageAttachment {};
@@ -88,13 +86,11 @@ struct WGPUSharedTextureMemoryVkImageLayoutEndState {};
 struct WGPUSharedTextureMemoryZirconHandleDescriptor {};
 struct WGPUStaticSamplerBindingLayout {};
 struct WGPUSubgroupMatrixConfig {};
-struct WGPUSupportedInstanceFeatures {};
 struct WGPUSurfaceDescriptorFromWindowsCoreWindow {};
 struct WGPUSurfaceDescriptorFromWindowsUWPSwapChainPanel {};
 struct WGPUSurfaceDescriptorFromWindowsWinUISwapChainPanel {};
 struct WGPUTexelBufferViewDescriptor {};
 struct WGPUTextureBindingViewDimensionDescriptor {};
-struct WGPUTextureComponentSwizzle {};
 struct WGPUYCbCrVkDescriptor {};
 struct WGPUAdapterPropertiesMemoryHeaps {};
 struct WGPUAdapterPropertiesSubgroupMatrixConfigs {};
@@ -111,7 +107,6 @@ struct WGPUSharedTextureMemoryAHardwareBufferProperties {};
 struct WGPUSharedTextureMemoryBeginAccessDescriptor {};
 struct WGPUSharedTextureMemoryDmaBufDescriptor {};
 struct WGPUSharedTextureMemoryEndAccessState {};
-struct WGPUTextureComponentSwizzleDescriptor {};
 struct WGPUDawnFormatCapabilities {};
 struct WGPURenderPassPixelLocalStorage {};
 struct WGPUSharedTextureMemoryDescriptor {};
@@ -128,7 +123,6 @@ struct WGPUAdapterPropertiesD3D {};
 struct WGPUAdapterPropertiesVk {};
 struct WGPUBindGroupDynamicBindingArray {};
 struct WGPUBufferHostMappedPointer {};
-struct WGPUCompatibilityModeLimits {};
 struct WGPUCopyTextureForBrowserOptions {};
 struct WGPUDawnAdapterPropertiesPowerPreference {};
 struct WGPUDawnBufferDescriptorErrorInfoFromWireClient {};
@@ -155,7 +149,6 @@ struct WGPUEmscriptenSurfaceSourceCanvasHTMLSelector {};
 struct WGPUExtent2D {};
 struct WGPUINTERNAL_HAVE_EMDAWNWEBGPU_HEADER {};
 
-struct WGPUExternalTextureBindingEntry {};
 struct WGPUColorTargetStateExpandResolveTextureDawn {};
 struct WGPUSharedBufferMemoryEndAccessState {};
 // struct WGPULoggingType {};

@@ -24,9 +24,9 @@ endif()
 set(WASI_WEBGPU_HEADERS_INCLUDE_DIR ${wasi_webgpu_headers_SOURCE_DIR})
 
 # Create an interface library for this header-only project
-add_library(dawn_webgpu_cpp INTERFACE)
+add_library(webgpu_dawn INTERFACE)
 
-target_include_directories(dawn_webgpu_cpp INTERFACE
+target_include_directories(webgpu_dawn INTERFACE
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
     $<INSTALL_INTERFACE:include>
     $<BUILD_INTERFACE:${WASI_WEBGPU_HEADERS_INCLUDE_DIR}>
@@ -34,14 +34,14 @@ target_include_directories(dawn_webgpu_cpp INTERFACE
 )
 
 # Export the library for use by other projects
-set_target_properties(dawn_webgpu_cpp PROPERTIES
+set_target_properties(webgpu_dawn PROPERTIES
     INTERFACE_CXX_STANDARD 17
     INTERFACE_CXX_STANDARD_REQUIRED ON
 )
 
 # Installation support (optional)
-install(TARGETS dawn_webgpu_cpp
-    EXPORT dawn_webgpu_cppTargets
+install(TARGETS webgpu_dawn
+    EXPORT webgpu_dawnTargets
     ARCHIVE DESTINATION lib
     LIBRARY DESTINATION lib
     RUNTIME DESTINATION bin
@@ -54,9 +54,9 @@ install(FILES
     DESTINATION include
 )
 
-install(EXPORT dawn_webgpu_cppTargets
-    FILE dawn_webgpu_cppTargets.cmake
-    NAMESPACE dawn_webgpu_cpp::
-    DESTINATION lib/cmake/dawn_webgpu_cpp
+install(EXPORT webgpu_dawnTargets
+    FILE DawnConfig.cmake
+    NAMESPACE dawn::
+    DESTINATION lib/cmake
 )
 
